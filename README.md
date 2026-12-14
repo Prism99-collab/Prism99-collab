@@ -19,6 +19,4 @@ Supabase · Vercel · Render · GitHub Pages
 
 ### What I’m working on lately:
 
-- **[WallSwitch](https://wallswitchapp.github.io/):** A still wallpaper on one monitor, a live playlist on the other.
-
-- **[Valsym](https://valsym.com/):** My Casablanca streetwear store.
+- **[WallSwitch](https://wallswitchapp.github.io/):** A still wallpaper on one monitor, a live playlist on the other, and better than you think :)
