@@ -1,6 +1,6 @@
 ## Hey, I’m Prism 👋
 
-I build Windows apps to make my desktop work the way I want, and I’m building a streetwear storefront for Valsym.
+I build things :)
 
 ### Tech Stack
 
