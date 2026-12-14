@@ -17,8 +17,8 @@ WPF · Win32 · WebView2 · PyQt6
 ![Supabase, Vercel, GitHub](https://skillicons.dev/icons?i=supabase,vercel,github)  
 Supabase · Vercel · Render · GitHub Pages
 
-### What I’m building
+### What I’m working on lately:
 
 - **[WallSwitch](https://wallswitchapp.github.io/):** A still wallpaper on one monitor, a live playlist on the other.
-- **[IconSwitch](https://github.com/Prism99-collab/Desktop-icons-hider):** A tiny Windows utility that hides desktop icons with a shortcut.
+
 - **[Valsym](https://valsym.com/):** My Casablanca streetwear store.
